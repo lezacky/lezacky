@@ -1,6 +1,6 @@
 # Steeve Nchanda
 
-**Senior Cyber AI & Process Automation Consultant**
+**Head of AI Consulting · AI Governance, Agents and Automation**
 
 I rethink how a job is done with AI, so agents do the heavy work securely and leave the decisions to people. I lead AI engineering teams and work with organisations on AI, data and security.
 
